@@ -1,0 +1,82 @@
+
+==================================================
+NETFLIX CONTENT & TREND ANALYSIS
+==================================================
+
+1. TOTAL CONTENT
+
+Total Titles: 8807
+
+
+2. MOVIES VS TV SHOWS
+
+   type  total
+  Movie   6131
+TV Show   2676
+
+
+3. TOP 5 COUNTRIES
+
+country
+United States     3690
+India             1046
+United Kingdom     806
+Canada             445
+France             393
+
+
+4. TOP 5 GENRES
+
+listed_in
+International Movies      2752
+Dramas                    2427
+Comedies                  1674
+International TV Shows    1351
+Documentaries              869
+
+
+5. MOST COMMON RELEASE YEAR
+
+ release_year  total
+         2018   1147
+
+
+6. TOP 5 CONTENT RATINGS
+
+rating  total
+ TV-MA   3207
+ TV-14   2160
+ TV-PG    863
+     R    799
+ PG-13    490
+
+
+7. MOVIE DURATION
+
+ average_duration  minimum_duration  maximum_duration
+            99.58               3.0             312.0
+
+
+8. TV SHOW SEASONS
+
+ average_seasons  maximum_seasons
+            1.76             17.0
+
+
+9. MOST TITLES ADDED IN A YEAR
+
+ date_added_year  total
+          2019.0   2016
+
+
+10. ANALYSIS NOTES
+
+- Country and genre counts are multi-label counts.
+- A title can belong to multiple countries or genres.
+- The dataset represents a historical snapshot.
+- These patterns do not prove the reasons behind
+  Netflix's content decisions.
+
+==================================================
+END OF REPORT
+==================================================
