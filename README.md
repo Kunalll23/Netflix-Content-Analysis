@@ -1,8 +1,6 @@
 # Netflix-Content-Analysis
 Netflix Content &amp; Trend Analysis using Python, SQL and Data Visualization
 
-# Netflix Content & Trend Analysis
-
 ## Project Overview
 
 This project analyzes Netflix movies and TV shows to identify content trends, distribution patterns, and useful business insights.
